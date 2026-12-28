@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.isoromeo.faridhussain.reader",
+      "sha256_cert_fingerprints": [
+        "73:0C:4A:69:6B:91:64:8C:DE:6E:E5:86:E0:46:70:15:68:1A:13:B4:FB:09:00:E1:2B:6E:44:2C:02:65:E5:DB"
+      ]
+    }
+  }
+]
