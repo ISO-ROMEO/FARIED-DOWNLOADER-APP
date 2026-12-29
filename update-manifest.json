@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "appId": "com.isoromeo.faridhussain.reader",
-  "versionName": "2.3.6",
-  "versionCode": 2024,
+  "versionName": "2.3.7",
+  "versionCode": 2025,
   "minNativeVersionCode": 2000,
-  "builtAt": "2026-12-29T15:52:09.711Z",
+  "builtAt": "2026-12-29T17:55:39.483Z",
   "signedForInPlaceUpdate": true,
   "includesUserAccounts": false,
   "updateStrategy": {
     "deltaUiOnly": {
-      "artifact": "FareedHusseinQuran-delta-web-v2.3.6.zip",
-      "estimatedBytes": 6844996,
-      "sha256": "ee224a54290dfd855f137c8ee0dc6b08c672adc778507c98f2be8efd9ce38686",
+      "artifact": "FareedHusseinQuran-delta-web-v2.3.7.zip",
+      "estimatedBytes": 6210562,
+      "sha256": "af6b198c7c7a5e6436bf96506f1801ed3c04d10fd546b2ab71dc98f5acedf76b",
       "excludes": [
         "audio/**",
         "assets/aistudio/**",
@@ -23,17 +23,17 @@
       "note": "Lightweight web/content update pack for UI, Quran text, Azkar, and feature updates without re-downloading bundled MP3 audio or browser-only gallery assets."
     },
     "fullNativeApk": {
-      "artifact": "FareedHusseinQuran-v2.3.6.apk",
-      "sizeBytes": 33868634,
-      "sha256": "6c7d4edee7594604a7506ae7f67174766912808f87a5d71147308ccd7ed7119f",
+      "artifact": "FareedHusseinQuran-v2.3.7.apk",
+      "sizeBytes": 33222381,
+      "sha256": "a7de9e29ce6d24afb8a091d4f062157741023fe56c9edc80c7b1d8ca474c4c9f",
       "requiresSameSigningKey": true,
       "note": "Signed with persistent project keystore — installs directly over previous signed versions without uninstalling."
     }
   },
   "sizeBreakdown": {
-    "webOnlyBytes": 14075917,
+    "webOnlyBytes": 13471303,
     "audioBytes": 13887948,
-    "totalDistBytes": 27963865
+    "totalDistBytes": 27359251
   },
   "bundledSurahs": [
     {
