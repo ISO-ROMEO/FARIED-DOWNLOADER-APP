@@ -2,16 +2,17 @@
   "schemaVersion": 1,
   "appId": "com.isoromeo.faridhussain.reader",
   "versionName": "2.3.8",
-  "versionCode": 2026,
+  "versionCode": 2027,
   "minNativeVersionCode": 2000,
-  "builtAt": "2026-12-30T11:00:36.081Z",
+  "builtAt": "2027-01-02T09:48:25.630Z",
+  "releaseNotes": "تحسينات وإصلاح بعض الأخطاء",
   "signedForInPlaceUpdate": true,
   "includesUserAccounts": false,
   "updateStrategy": {
     "deltaUiOnly": {
       "artifact": "FareedHusseinQuran-delta-web-v2.3.8.zip",
-      "estimatedBytes": 6210528,
-      "sha256": "7c34b221b3fde0662e2ff7f0d6be4ce4268b350d9e44aee1b59900870a0e97b1",
+      "estimatedBytes": 4709355,
+      "sha256": "5665ca8dce186fbb5c2eb503513b25b0edac32eaeea81ed91a66acdc29a4dd23",
       "excludes": [
         "audio/**",
         "assets/aistudio/**",
@@ -24,25 +25,16 @@
     },
     "fullNativeApk": {
       "artifact": "FareedHusseinQuran-v2.3.8.apk",
-      "sizeBytes": 33222337,
-      "sha256": "e1339a7d4ab5fa0cb5d199cc9d429ad16b46e89c4fdb994a65560d9d8a923dce",
+      "sizeBytes": 10789451,
+      "sha256": "35fb835c97f2e9f18aa0c4af441e39c161806114ccb6e94ec23407dd18c7be2b",
       "requiresSameSigningKey": true,
       "note": "Signed with persistent project keystore — installs directly over previous signed versions without uninstalling."
     }
   },
   "sizeBreakdown": {
-    "webOnlyBytes": 13471303,
-    "audioBytes": 13887948,
-    "totalDistBytes": 27359251
+    "webOnlyBytes": 11514645,
+    "audioBytes": 2792158,
+    "totalDistBytes": 14306803
   },
-  "bundledSurahs": [
-    {
-      "surahNumber": 76,
-      "fileName": "surah-076.mp3",
-      "relativePath": "audio/recitations/surah-076.mp3",
-      "sizeBytes": 3969507,
-      "sha256": "3000f816fd1566f69b758679007877dc4855b97654a0c54bf71af2bc268114d1",
-      "bundled": true
-    }
-  ]
+  "bundledSurahs": []
 }
